@@ -1,0 +1,10 @@
+<?xml version="1.0"?>
+<!-- The provider type: its id is also the name of its field adapter and of its settings group. -->
+<webforms xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+    <captcha_types>
+        <type id="acme_math" order="100">
+            <label>Math Question</label>
+            <model>Acme\SampleCaptcha\Model\Captcha\MathQuestion</model>
+        </type>
+    </captcha_types>
+</webforms>

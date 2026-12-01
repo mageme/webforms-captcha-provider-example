@@ -1,0 +1,14 @@
+<?xml version="1.0"?>
+<config xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+        xsi:noNamespaceSchemaLocation="urn:magento:module:Magento_Store:etc/config.xsd">
+    <default>
+        <webforms>
+            <captcha>
+                <acme_math>
+                    <validation_failure_message>The answer to the math question is not right.</validation_failure_message>
+                    <technical_failure_message>Please answer the math question.</technical_failure_message>
+                </acme_math>
+            </captcha>
+        </webforms>
+    </default>
+</config>

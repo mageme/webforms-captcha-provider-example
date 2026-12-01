@@ -1,0 +1,12 @@
+<?xml version="1.0"?>
+<config xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+        xsi:noNamespaceSchemaLocation="urn:magento:framework:ObjectManager/etc/config.xsd">
+    <!-- The field adapter of the provider, under the provider's id: loaded on Luma, Hyvä and Breeze alike. -->
+    <type name="MageMe\WebForms\Block\Init">
+        <arguments>
+            <argument name="adapters" xsi:type="array">
+                <item name="acme_math" xsi:type="string">Acme_SampleCaptcha::js/field/acme_math.js</item>
+            </argument>
+        </arguments>
+    </type>
+</config>

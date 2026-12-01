@@ -1,0 +1,14 @@
+{
+    "name": "acme/module-sample-captcha",
+    "description": "Sample custom CAPTCHA provider for MageMe WebForms 4: a math question.",
+    "type": "magento2-module",
+    "license": "MIT",
+    "require": {
+        "php": "~8.1.0||~8.2.0||~8.3.0||~8.4.0||~8.5.0",
+        "mageme/module-webforms-base": "^4.0.1"
+    },
+    "autoload": {
+        "files": ["registration.php"],
+        "psr-4": {"Acme\\SampleCaptcha\\": ""}
+    }
+}

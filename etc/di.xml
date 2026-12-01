@@ -1,0 +1,11 @@
+<?xml version="1.0"?>
+<config xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+        xsi:noNamespaceSchemaLocation="urn:magento:framework:ObjectManager/etc/config.xsd">
+    <!-- Both arguments are required: the default block is abstract. -->
+    <type name="Acme\SampleCaptcha\Model\Captcha\MathQuestion">
+        <arguments>
+            <argument name="captchaRenderer" xsi:type="object">MageMe\WebForms\Block\Form\Element\Captcha\Renderer</argument>
+            <argument name="captchaBlock" xsi:type="object">Acme\SampleCaptcha\Block\Captcha\MathQuestion</argument>
+        </arguments>
+    </type>
+</config>

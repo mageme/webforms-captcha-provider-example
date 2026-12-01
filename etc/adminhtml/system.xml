@@ -1,0 +1,27 @@
+<?xml version="1.0"?>
+<config xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+        xsi:noNamespaceSchemaLocation="urn:magento:module:Magento_Config:etc/system_file.xsd">
+    <system>
+        <section id="webforms">
+            <group id="captcha">
+                <group id="acme_math" translate="label" type="text" sortOrder="100" showInDefault="1"
+                       showInWebsite="1" showInStore="1">
+                    <depends>
+                        <field id="type">acme_math</field>
+                    </depends>
+                    <label>Math Question</label>
+                    <field id="validation_failure_message" translate="label comment" type="textarea" sortOrder="10"
+                           showInDefault="1" showInWebsite="1" showInStore="1" canRestore="1">
+                        <label>Wrong Answer Message</label>
+                        <comment>Shown to visitors whose answer is not right.</comment>
+                    </field>
+                    <field id="technical_failure_message" translate="label comment" type="textarea" sortOrder="20"
+                           showInDefault="1" showInWebsite="1" showInStore="1" canRestore="1">
+                        <label>No Answer Message</label>
+                        <comment>Shown when a submission arrives without an answer.</comment>
+                    </field>
+                </group>
+            </group>
+        </section>
+    </system>
+</config>

@@ -1,0 +1,28 @@
+<?php
+/**
+ * Sample of a custom CAPTCHA provider for MageMe WebForms 4.
+ *
+ * One template for Luma, Hyvä and Breeze: it prints only a descriptor, and the field adapter builds the control.
+ */
+use Acme\SampleCaptcha\Block\Captcha\MathQuestion as Block;
+use Acme\SampleCaptcha\Model\Captcha\MathQuestion;
+use Magento\Framework\Escaper;
+
+/** @var Block $block */
+/** @var Escaper $escaper */
+
+/** @var MathQuestion $captcha */
+$captcha = $block->getCaptcha();
+$question = $captcha->newQuestion();
+$uid = $block->getUid();
+$descriptor = [
+    'type'        => MathQuestion::TYPE_NAME,
+    'critical'    => true,
+    'containerId' => 'captcha-container-' . $uid,
+    'options'     => [
+        'label'     => (string)__('What is %1?', $question['question']),
+        'signature' => $question['signature'],
+    ],
+];
+?>
+<div hidden data-mm-form-uid="<?= $escaper->escapeHtmlAttr($uid) ?>" data-mm-field="<?= $escaper->escapeHtmlAttr(json_encode($descriptor)) ?>"></div>
